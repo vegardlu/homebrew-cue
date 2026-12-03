@@ -8,25 +8,25 @@ cask "cue-cli" do
     end
   end
 
-  version "6.69.12"
+  version "6.69.19"
 
   on_macos do
     on_arm do
-      sha256 "db3b8c7966badce80ad2808fb6599109a718fd40340e420789444761f4064957"
+      sha256 "f87d207849649269152c9f3c593b7eab3d303ee37e58310113586eb14ecccd98"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2240d74a1c393f094464c5d9d51737d7607a7d3e7a8b14527678c253d100627d"
+      sha256 "b4b55a18b4ace8c28b56334f5e6314a9ca1a93226e606d39adceeb9539eb6518"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "a226a6bb4b41c247d2829dca4d3b8e8d007a5f671bb4a61938ef2032a4a6229d"
+      sha256 "e73b8e2d9c1d7b08303c74cd8160332ab2f59d577cb6420d79412ddbac5b36dd"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0f0f039a737c85770df2836013517f49ce6bd8fed0971fae70b6c2f2e944813e"
+      sha256 "b2374825d3c7298ad956f28899a21e7b67d41663b7c058506acc0fe26c8a1075"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -44,7 +44,7 @@ cask "cue-cli" do
   zsh_completion "completions/_cue"
   fish_completion "completions/cue.fish"
 
-  # No zap stanza required
+  zap :not_required
 
   caveats <<~EOS
     The 'cue' binary may conflict with the CUE language CLI (cuelang.org).
