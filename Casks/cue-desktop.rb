@@ -1,6 +1,6 @@
 cask "cue-desktop" do
-  version "0.23.0"
-  sha256 "f9e9015a7870ad5f88154df538ad2b382e818404671c133db6a2d2df1694d0fd"
+  version "0.24.0"
+  sha256 "9f1291695c243f2cec600f1d013a6a7f7ac4e4a0d2940572c933c5ec1e3697d6"
 
   url "https://github.com/vegardlu/homebrew-cue/releases/download/cue-macos-v#{version}/Cue-#{version}.dmg"
   name "Cue"
