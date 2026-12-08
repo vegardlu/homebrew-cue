@@ -6,6 +6,14 @@
         <description>Updates for the Cue Mac app.</description>
         <language>en</language>
         <item>
+            <title>0.25.1</title>
+            <pubDate>Tue, 08 Dec 2026 10:18:51 +0100</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>0.25.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/vegardlu/homebrew-cue/releases/download/cue-macos-v0.25.1/Cue-0.25.1.dmg" sparkle:edSignature="6Xd+Mi7YwMxuqtTQAOTu79PSHkk8FW8OE46Pah68vrhQIXbvieg15bZXbHb15Yc5GhUQGgC1dvhKJHH43Qy3BA==" length="30577253" type="application/octet-stream" />
+        </item>
+        <item>
             <title>0.25.0</title>
             <pubDate>Mon, 07 Dec 2026 16:23:10 +0100</pubDate>
             <sparkle:version>36</sparkle:version>
