@@ -8,31 +8,31 @@ cask "cue-cli" do
     end
   end
 
-  version "6.70.4"
+  version "6.71.0"
 
   on_macos do
     on_arm do
-      sha256 "0c9925b8fcc9f5cbe0651d37305a1dbda4d2872349c0128c3c11d7be77a5ad6b"
+      sha256 "72e5036858c3c7a2cc16f365d813349231189d181943d1b9a2ed2003d60168bd"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9913ce11d41080415a5b45cd31507ce5f8bb36e12fc3c3d704f65c4f631f8cb2"
+      sha256 "578b5f07d313344d26f22403968ad13ab0a3240d84e87c6bf105be4f994a327b"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "9b828e1391090eac72eddf7418e81503eb394d5de339cf70b8a0889ecc627349"
+      sha256 "ff6372337fa7b7d1af8dc798224440fcd765805f09d45b36b66ab8528f74bc19"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c16f38bd92792f1a5727eadd0da4fb7a54bd65f38a3769f5ff93bfcaa811e671"
+      sha256 "b1271284ff3972516c8f7d6aab13d400883d610491f2a74cdd2f692423c57107"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "cue-cli"
-  desc "Cue CLI — coordinate events from the command line"
+  desc "Cue CLI — coordinate a group from the command line"
   homepage "https://getcue.net/cli"
 
   livecheck do
