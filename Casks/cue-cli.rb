@@ -8,25 +8,25 @@ cask "cue-cli" do
     end
   end
 
-  version "6.71.0"
+  version "6.71.1"
 
   on_macos do
     on_arm do
-      sha256 "72e5036858c3c7a2cc16f365d813349231189d181943d1b9a2ed2003d60168bd"
+      sha256 "4dc904001db9b05c92ac517482ede17ed4a73a3897fc9e63f2aba331889e5e81"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "578b5f07d313344d26f22403968ad13ab0a3240d84e87c6bf105be4f994a327b"
+      sha256 "26ea1c6d23ffc17b6f814d8f50ee9ef1e82dae422fe50e54608af01897084f60"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "ff6372337fa7b7d1af8dc798224440fcd765805f09d45b36b66ab8528f74bc19"
+      sha256 "71c2249a7a8b8f49a9a677302a6ab794e3f75e0b0f9681a31fd7ac9906e40c5a"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b1271284ff3972516c8f7d6aab13d400883d610491f2a74cdd2f692423c57107"
+      sha256 "248fe2d80aaa0838d23334d0c6a9b15c14a20578829035f42963ebcee91942ff"
       url "https://github.com/vegardlu/cue-cli/releases/download/v#{version}/cue_#{version}_linux_amd64.tar.gz"
     end
   end
