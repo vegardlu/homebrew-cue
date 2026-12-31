@@ -1,6 +1,6 @@
 cask "cue-desktop" do
-  version "0.27.1"
-  sha256 "788f538f49f83d40d3d9da78fcb8ee365e6f9fb61a55ffea61e551e586c42364"
+  version "0.27.2"
+  sha256 "3a194ed8593649fbe8ec3c982c02d417d9ee333b46a2c73cdde4a9cbf111b8b4"
 
   url "https://github.com/vegardlu/homebrew-cue/releases/download/cue-macos-v#{version}/Cue-#{version}.dmg"
   name "Cue"
@@ -18,10 +18,8 @@ cask "cue-desktop" do
   app "Cue.app"
 
   zap trash: [
-    "~/Library/Application Support/cc.lundeberg.cue-macos",
+    "~/Library/Application Scripts/cc.lundeberg.cue-macos",
     "~/Library/Caches/cc.lundeberg.cue-macos",
-    "~/Library/HTTPStorages/cc.lundeberg.cue-macos",
-    "~/Library/Preferences/cc.lundeberg.cue-macos.plist",
-    "~/Library/Saved Application State/cc.lundeberg.cue-macos.savedState",
+    "~/Library/Containers/cc.lundeberg.cue-macos",
   ]
 end
