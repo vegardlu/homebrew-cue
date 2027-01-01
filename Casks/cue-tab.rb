@@ -1,6 +1,6 @@
 cask "cue-tab" do
-  version "0.3.0"
-  sha256 "4bfa740fd9f4727ba86eb20b52fec09d73fd876edb107e573cf184be8d1b4e81"
+  version "0.4.0"
+  sha256 "68b4d6268edd1976c70ef53752c5bbb09431ffb274e5331a0e8820c77926a1d3"
 
   url "https://github.com/vegardlu/cue-tab-releases/releases/download/v#{version}/CueTab-#{version}.dmg"
   name "Cue Tab"
